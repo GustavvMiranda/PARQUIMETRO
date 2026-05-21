@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- Define que o documento é HTML5 -->
+
+<html lang="pt-BR">
+<!-- Define o idioma da página (português do Brasil) -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Permite usar acentos corretamente -->
+
+    <title>Parquímetro</title>
+    <!-- Título que aparece na aba do navegador -->
+
+    <link rel="stylesheet" href="styles.css">
+    <!-- Conecta o arquivo CSS para estilização -->
+</head>
+
+<body>
+
+    <h2>Simulador de Parquímetro</h2>
+    <!-- Título visível na página -->
+
+    <input type="number" id="valor" placeholder="Digite o valor em R$" step="0.01">
+    <!-- Campo onde o usuário digita o valor -->
+    <!-- type="number" = só aceita números -->
+    <!-- id="valor" = usado no JS para pegar esse valor -->
+    <!-- step="0.01" = permite centavos -->
+
+    <button onclick="calcular()">Calcular</button>
+    <!-- Botão que chama a função calcular() no JavaScript -->
+
+    <p id="resultado"></p>
+    <!-- Parágrafo onde será exibido o resultado -->
+
+    <script src="scripts.js"></script>
+    <!-- Importa o JavaScript -->
+</body>
+</html>

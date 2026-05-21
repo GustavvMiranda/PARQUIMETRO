@@ -1,0 +1,37 @@
+body {
+    font-family: Arial;
+    /* Define a fonte da página */
+
+    text-align: center;
+    /* Centraliza todo o conteúdo */
+
+    margin-top: 50px;
+    /* Dá um espaço no topo */
+}
+
+input {
+    padding: 10px;
+    /* Espaço interno */
+
+    font-size: 16px;
+    /* Tamanho da fonte */
+}
+
+button {
+    padding: 10px 15px;
+    /* Espaçamento interno */
+
+    font-size: 16px;
+    /* Tamanho do texto */
+
+    cursor: pointer;
+    /* Muda o cursor ao passar o mouse */
+}
+
+#resultado {
+    margin-top: 20px;
+    /* Espaço acima do resultado */
+
+    font-weight: bold;
+    /* Deixa o texto em negrito */
+}
